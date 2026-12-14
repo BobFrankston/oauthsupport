@@ -48,3 +48,4 @@ package-lock.json
 .claude/
 *.tgz
 .commitmsg
+.llm/
